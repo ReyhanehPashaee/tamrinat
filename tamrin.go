@@ -40,7 +40,7 @@ func main() {
 
 		case 2:
 			if len(tasks) == 0 {
-				fmt.Println("No tasks available!")
+				fmt.Println("No tasks available! ")
 			} else {
 				fmt.Println("\nYour Tasks:")
 
