@@ -53,7 +53,7 @@ func main() {
 			var search string
 
 			if len(tasks) == 0 {
-				fmt.Println("No tasks available!")
+				fmt.Println("No tasks available!!")
 				continue
 			}
 
