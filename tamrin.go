@@ -75,7 +75,7 @@ func main() {
 			}
 
 		case 4:
-			fmt.Println("Goodbye!")
+			fmt.Println("Take Care")
 			return
 
 		default:
